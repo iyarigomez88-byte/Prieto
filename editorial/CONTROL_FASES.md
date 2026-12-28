@@ -48,4 +48,16 @@
 
 [Prompts del capítulo III](ilustraciones/CAPITULO_03_PROMPTS.md).
 
+## Capítulo IV — El reverso de la copia (título provisional)
+
+- [x] Ampliar extensión narrativa a petición del autor.
+- [x] Completar borrador 0.1 en `borrador/capitulo-04`.
+- [x] Calcular métricas narrativas: 4996 palabras; aproximadamente 22 minutos a 230 palabras/minuto.
+- [x] Registrar avance comprobable de pistas y distinguir hipótesis.
+- [x] Documentar cuatro escenas candidatas para ilustraciones originales.
+- [ ] Auditoría de continuidad, ritmo, cronología y procedimientos ficticios.
+- [ ] Generar, aprobar y maquetar ilustraciones.
+
+[Prompts del capítulo IV](ilustraciones/CAPITULO_04_PROMPTS.md).
+
 Los checklists específicos se actualizan con evidencia real; no se anticipan cierres de fase.
