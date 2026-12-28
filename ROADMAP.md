@@ -1,6 +1,7 @@
-# Roadmap editorial — PRIETO / La anatomía del error
+# Roadmap editorial — PRIETO / El Índice de las Sombras
 
 **Autor:** Iyari Cancino Gómez  
+**Sello:** Editorial BlackMamba  
 **Estado:** 0.1 / planteamiento. Todos los objetivos son provisionales.
 
 ## Fase 1. Arquitectura narrativa
@@ -30,10 +31,25 @@
 - [ ] Auditar posibles spoilers visuales y pistas intencionales.
 
 ## Fase 5. Producción editorial
+- [x] Definir la denominación Editorial BlackMamba como sello propio del proyecto.
+- [x] Confirmar el título definitivo: El Índice de las Sombras.
+- [ ] Unificar la cubierta gráfica definitiva con la portada interior y los metadatos.
+- [ ] Preparar ficha editorial, página legal y créditos definitivos; verificar registros e ISBN cuando corresponda.
+- [ ] Validar variante de cubierta para impresión económica en papel blanco.
 - [ ] Corrección de estilo y pruebas.
 - [ ] Ediciones de lectura en DOCX y PDF.
 - [ ] Maquetación de la edición ilustrada.
 - [ ] Registro de versiones y créditos de las obras gráficas.
+
+## Fase 6. Distribución comercial
+- [ ] Generar EPUB adaptable, validarlo con EPUBCheck y probarlo en lectores reales.
+- [ ] Preparar PDF de impresión y las cubiertas según especificaciones de cada tienda.
+- [ ] Revisar derechos, ISBN cuando corresponda, declaraciones sobre contenido generado por IA y requisitos de cada plataforma.
+- [ ] Configurar cuentas, pagos y datos fiscales exclusivamente en los portales oficiales.
+- [ ] Publicar en Google Play Libros, Amazon KDP, Apple Books y Kobo, sujeto a elegibilidad y aprobación.
+- [ ] Verificar fichas de compra, muestras, enlaces, precios y disponibilidad.
+- [ ] Mantener distribución digital no exclusiva al inicio; revisar condiciones antes de inscribirse en programas exclusivos.
+- Consulte [PLAN_DISTRIBUCION.md](editorial/PLAN_DISTRIBUCION.md).
 
 ## Condición de privacidad
 Repositorio visible al público en la fecha de inicialización. No incorporar capítulos completos inéditos ni el mapa de grandes revelaciones mientras la visibilidad no sea privada.
