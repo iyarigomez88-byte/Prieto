@@ -18,6 +18,7 @@ El autor autorizó trabajar en propuestas gráficas del capítulo I antes de fin
 - [Capítulo III — prompts originales y escenas](ilustraciones/CAPITULO_03_PROMPTS.md).
 - [Capítulo IV — prompts originales y escenas](ilustraciones/CAPITULO_04_PROMPTS.md).
 - [Capítulo V — prompts originales y escenas](ilustraciones/CAPITULO_05_PROMPTS.md).
+- [Capítulo VI — prompts originales y escenas](ilustraciones/CAPITULO_06_PROMPTS.md).
 - [Control de fases](CONTROL_FASES.md).
 
-Estado: prompts de los capítulos I, II, III, IV y V preparados; no se declara ninguna ilustración interior final incorporada.
+Estado: prompts de los capítulos I, II, III, IV, V y VI preparados; no se declara ninguna ilustración interior final incorporada.
