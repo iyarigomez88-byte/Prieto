@@ -1,6 +1,6 @@
 # Capítulo I — Fe de erratas
 
-**La anatomía del error**  
+**El Índice de las Sombras**  
 **Iyari Cancino Gómez**
 
 > **Borrador literario 0.2.** Texto de trabajo, todavía sujeto a desarrollo y corrección. Los documentos y procedimientos son recursos de ficción, no una descripción certificada de trámites reales.
