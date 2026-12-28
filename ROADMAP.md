@@ -17,8 +17,8 @@
 ## Fase 2. Escritura
 - [x] Escribir borrador 0.2 del capítulo I, «Fe de erratas» (4 608 palabras según métrica registrada en rama de trabajo).
 - [x] Desarrollar borrador 0.1 de capítulo II, «La caja sin inventario» (título provisional; 3467 palabras).
-- [x] Desarrollar borrador 0.1 del capítulo III, «La dirección incompleta» (título provisional; 3475 palabras).
-- [x] Desarrollar borrador 0.1 del capítulo IV, «El reverso de la copia» (título provisional; 4996 palabras, extensión ampliada a petición del autor).
+- [x] Desarrollar borrador revisado 0.2 del capítulo III, «La dirección incompleta» (título provisional; 4075 palabras).
+- [x] Desarrollar borrador 0.1 del capítulo IV, «El reverso de la copia» (título provisional; 5095 palabras, extensión ampliada a petición del autor).
 - [ ] Revisar extensión, tensión narrativa y continuidad de capítulos I–IV.
 - [ ] Revisión estructural; después revisión frase a frase.
 - [ ] Desarrollar cuatro actos y 24 capítulos (estructura sujeta a la historia).
