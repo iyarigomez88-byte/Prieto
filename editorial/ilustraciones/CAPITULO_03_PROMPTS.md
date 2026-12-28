@@ -2,7 +2,7 @@
 
 **Obra:** El Índice de las Sombras · Editorial BlackMamba  
 **Autor:** Iyari Cancino Gómez  
-**Estado:** tres composiciones candidatas redactadas desde el borrador 0.1; las imágenes aún no se han generado ni aprobado.
+**Estado:** tres composiciones candidatas redactadas desde el borrador 0.2 (se conservan las tres anclas del 0.1); las imágenes aún no se han generado ni aprobado.
 
 Dirección de arte: grabado original de inspiración clásica decimonónica, plumilla, buril, trama cruzada, negro sobre blanco, contornos orgánicos, blancos generosos, sin copiar obras existentes. Variar encuadre, escala y función. Preparar 300 DPI al tamaño de impresión, 600 deseable para línea fina; rótulos y pies fuera de la imagen.
 
