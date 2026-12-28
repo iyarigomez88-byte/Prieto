@@ -12,13 +12,13 @@ Extiende el [registro I–III](CONTINUIDAD_I_III.md). Su contenido corresponde a
 | Cartón | Conserva palabra Depósito y dos cifras parciales; se compara con la placa, sin identificación. | Que el 17 sea un identificador completo o que se demuestre su procedencia. |
 | Serie OR y reproducciones | Registro de trabajo y constancia indican que cinco antecedentes se reprodujeron juntos en una consulta más amplia; Silvia recuerda haber dejado la carpeta para recogida. | Quién recogió copias, quién seleccionó esas cinco, si las impresiones halladas son las mismas; procedencia de las dos referencias restantes. |
 | Observación de identidad | Salcedo y Lidia localizan otra copia antigua, no el original, con nota marginal «La interesada no autorizó la entrega». Ernesto cree reconocer su letra. | Quién omitió la nota en la versión reciente, si el recorte fue deliberado, identidad de la interesada y qué se entregó. |
-| Llamadas | Números/identidad siguen sin acreditarse; Mara no confirma conservación del sobre ni entrega datos al desconocido. | Que el interlocutor trabaje en archivos o conozca todos los hechos. |
+| Llamadas | Números/identidad siguen sin acreditarse; Mara no confirma conservación del sobre ni entrega datos al desconocido; envía su relato personal a Lidia, no una transcripción.  | Que el interlocutor trabaje en archivos o conozca todos los hechos. |
 | «ENTREGAR A LA OTRA» | La frase sigue escrita en el sobre; hipótesis alternativas abiertas. | Referente, destinatario o significado definitivo. |
 
 ## Avance estructural
 - I: contradicción inicial, firma y retrato parcial.
 - II: caja y delegación admitida.
-- III: investigación urbana, dos entradas y segunda llamada.
+- III (0.2): investigación urbana, dos entradas, fotos contemporáneas, relato personal de segunda llamada y pregunta de responsabilidad por quien esperaba el sobre.
 - IV: verificación material del retrato, dato espacial 17, reproducción conjunta de cinco referencias y nueva nota que cuestiona la actuación de Ernesto.
 
 ## Tareas de revisión
