@@ -3,7 +3,7 @@
 **El Índice de las Sombras**  
 **Iyari Cancino Gómez**
 
-> **Borrador literario 0.1.** Título provisional. Continuación de «La dirección incompleta» (0.1).
+> **Borrador literario 0.1.** Título provisional. Continuación de «La dirección incompleta» (0.2).
 
 ---
 
@@ -27,6 +27,8 @@ Ella le acercó un vaso vacío.
 
 —Lo que dijimos ayer. Guardarlo. Y contar lo que sabemos sin inventar lo que falta.
 
+El cuaderno de Mara seguía abierto junto al sobre. Ernesto volvió a leer la pregunta que ella había dejado allí la noche anterior: quién estaba esperando. Era difícil atenderla sin preguntarse qué le había costado a esa persona su prisa.
+
 —¿Y si la persona llama otra vez?
 
 —No le vamos a entregar nada.
@@ -41,11 +43,11 @@ Le gustaba pensar que su mujer había adquirido aquella prudencia gracias a tant
 
 Lidia estaba colocando pequeños trozos de papel entre las páginas de un libro cuando Ernesto llegó a la oficina.
 
-Le enseñó el registro de llamadas de Mara y explicó, lo más fielmente que pudo, lo que su esposa le había contado. Lidia anotó que él no había escuchado directamente la conversación.
+Mara había ofrecido la noche anterior su relato escrito a Lidia. Ella lo había recibido por el medio que habían acordado: incluía la hora del historial y la advertencia de que las preguntas no eran una transcripción exacta. Ernesto aportó únicamente lo que su esposa le había contado, sin hacerse pasar por testigo de la conversación.
 
 —No voy a atribuir esta llamada a nadie del archivo —dijo—. Puede tener relación con las solicitudes o no. Vamos a conservar tu información como lo que es.
 
-—Mi esposa no tuvo esa precaución cuando le preguntaron por el sobre.
+—Me preocupa que le vuelvan a preguntar por el sobre.
 
 Lidia levantó una ceja.
 
@@ -53,7 +55,7 @@ Lidia levantó una ceja.
 
 —Pidió que se identificaran.
 
-—Entonces tuvo exactamente esa precaución.
+—Entonces ha hecho bien en no proporcionar información.
 
 Ernesto asintió.
 
@@ -599,7 +601,9 @@ Durante varios minutos comparó las dos cosas como si pudiera exigirles que comp
 
 No lo hicieron.
 
-Mara sacó la segunda fotografía.
+Mara mostró también las dos fotografías contemporáneas que había tomado con el teléfono el día de su visita a Inés. Eran otra referencia espacial, no una confirmación del aspecto de las oficinas en aquellos años.
+
+Sacó la segunda fotografía.
 
 —Y ésta es Amalia.
 
