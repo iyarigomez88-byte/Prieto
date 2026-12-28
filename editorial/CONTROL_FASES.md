@@ -72,4 +72,16 @@
 
 [Prompts del capítulo V](ilustraciones/CAPITULO_05_PROMPTS.md).
 
+## Capítulo VI — Las constancias ausentes (título provisional)
+
+- [x] Continuar la investigación de los dos sobres y recuperar el sentido de una pista del capítulo I.
+- [x] Completar borrador 0.1 en `borrador/capitulo-06` como cierre propuesto del acto I.
+- [x] Registrar métricas narrativas: 4795 palabras; aproximadamente 21 minutos a 230 palabras/minuto.
+- [x] Actualizar [Continuidad I–VI](CONTINUIDAD_I_VI.md) y distinguir hechos de hipótesis.
+- [x] Documentar cuatro escenas candidatas y prompts originales.
+- [ ] Auditar capítulos I–VI y aprobar cierre del acto antes de consolidarlo.
+- [ ] Generar, seleccionar y maquetar ilustraciones.
+
+[Prompts del capítulo VI](ilustraciones/CAPITULO_06_PROMPTS.md).
+
 Los checklists específicos se actualizan con evidencia real; no se anticipan cierres de fase.
