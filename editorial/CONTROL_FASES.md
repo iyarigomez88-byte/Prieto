@@ -28,10 +28,13 @@
 ## Capítulo II — La caja sin inventario (título provisional)
 
 - [x] Definir continuidad: sobre amarillo, fotografía recortada, serie OR, firma antigua.
-- [ ] Completar borrador.
-- [ ] Calcular métricas del cuerpo narrativo.
+- [x] Completar borrador 0.1 en `borrador/capitulo-02`.
+- [x] Calcular métricas del cuerpo narrativo: 3467 palabras; aproximadamente 15 minutos a 230 palabras/minuto.
 - [ ] Auditar continuidad y ritmo.
-- [ ] Definir escenas candidatas y prompts visuales después del borrador.
+- [x] Definir tres escenas candidatas y prompts originales después del borrador.
+- [ ] Generar y seleccionar imágenes según paginación.
 - [ ] Aprobar arte y maquetación.
+
+[Prompts del capítulo II](ilustraciones/CAPITULO_02_PROMPTS.md).
 
 Los checklists específicos se actualizan con evidencia real; no se anticipan cierres de fase.
