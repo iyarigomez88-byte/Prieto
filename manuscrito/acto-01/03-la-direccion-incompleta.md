@@ -3,7 +3,7 @@
 **El Índice de las Sombras**  
 **Iyari Cancino Gómez**
 
-> **Borrador literario 0.1.** Título provisional. Continuación de «La caja sin inventario» (0.1).
+> **Borrador literario 0.2.** Título provisional. Continuación de «La caja sin inventario» (0.1). Revisión de continuidad, causalidad y voz narrativa.
 
 ---
 
@@ -39,7 +39,7 @@ Le enseñó la pantalla a Lidia.
 
 —Es un aparato carísimo.
 
-—Hablar de dinero siempre os ha resultado más fácil, ¿verdad?
+—Para ustedes siempre ha sido más fácil hablar de dinero, ¿verdad?
 
 Ernesto guardó el teléfono.
 
@@ -91,7 +91,7 @@ Mara levantó la cabeza.
 
 —No me digas.
 
-—No digo que lo necesitemos entero.
+—No digo que vayamos a usarlo entero.
 
 —Puedes vivir sin usar la gaveta, Ernesto. Nadie va a levantar un acta.
 
@@ -273,6 +273,8 @@ Antes de salir se detuvo junto a la entrada y miró hacia el extremo de la facha
 
 Le pareció curioso.
 
+Antes de seguir, Mara cruzó la calle y tomó dos fotografías con el teléfono: una de la fachada completa y otra de la puerta angosta. En la panadería preguntó cómo se llamaba ahora la calle. Escribió el nombre en el cuaderno, seguido de una advertencia: *el de hoy, no el de entonces*. No necesitaba que Ernesto completara los espacios vacíos.
+
 Al llegar a casa de Inés, encontró una bicicleta apoyada contra una pared y un pequeño jardín de plantas que crecían en cubetas de pintura, macetas de barro y bolsas negras.
 
 Una anciana regaba un árbol de limón con un vaso de plástico.
@@ -359,6 +361,28 @@ Inés se rio.
 
 —A veces ni yo me hacía caso.
 
+Dejó la fotografía en el borde de su falda, cuidando que no tocara la venda. Había una gota de agua en el vaso que usaba para regar y la anciana se empeñó en recogerla antes de continuar.
+
+—Una vez vino una señora de fuera —dijo—. Buscaba un papel que había dejado ahí. No sé para qué lo necesitaba. Le dieron tantas vueltas que terminó viniendo los sábados, cuando no tenía que pedir permiso en su trabajo. Me acuerdo porque los sábados casi no vendía comida.
+
+—¿Lo encontró?
+
+—No sé. Una semana dejó de venir.
+
+Mara había esperado una explicación más interesante. Entonces vio que Inés volvía a inclinarse hacia el limonero, como si acabara de recordar una deuda pequeña.
+
+—Lo que sí recuerdo —añadió la anciana— es que la última vez me pidió que le guardara unos tacos. Dijo que regresaba enseguida. Me quedé hasta tarde con el plato tapado.
+
+No dio nombre ni fecha. Mara no los apuntó como si los hubiera recibido. Se limitó a escribir: *No todas las personas que dejaron de regresar habían encontrado lo que buscaban.*
+
+Inés miró el cuaderno.
+
+—¿Eso para qué es?
+
+—Para no poner después palabras en su boca.
+
+—Ah, bueno. Eso sí me parece bien.
+
 Mara le agradeció el tiempo. Estaba a punto de guardar el cuaderno cuando Inés le señaló la foto.
 
 —Es bonito que todavía la tengas. Esa entrada salió en muchas fotografías; la pared era blanca y había bastante luz por la mañana. Los fines de semana se instalaba un fotógrafo en la banqueta de enfrente.
@@ -405,7 +429,17 @@ Cuando Mara volvió a casa, encontró a Ernesto de rodillas junto al refrigerado
 
 —Es bastante interesante.
 
-Mara le contó lo que había averiguado. Le explicó que Inés no había identificado a Amalia ni recordaba nombres fiables; sólo distinguía entre la circulación de quienes visitaban la clínica y la de quienes acudían a las oficinas en el edificio contiguo. Le contó también lo que le habían dicho sobre el fotógrafo.
+Mara le contó lo que había averiguado. Le explicó que Inés no había identificado a Amalia ni recordaba nombres fiables; sólo distinguía entre la circulación de quienes visitaban la clínica y la de quienes acudían a las oficinas en el edificio contiguo. Le contó también lo que le habían dicho sobre el fotógrafo y le mostró las dos imágenes de la fachada actual.
+
+Ernesto amplió la segunda con dos dedos.
+
+—Es bastante angosta.
+
+—El teléfono no la hace más ancha.
+
+—No, quiero decir que quizá no era una entrada principal.
+
+—Pues pregúntate por qué necesitábamos que lo fuera.
 
 Ernesto dejó el instructivo sobre una silla.
 
@@ -419,7 +453,7 @@ Mara negó con la cabeza.
 
 —Recuerdo que la mujer del fotógrafo nos pidió que no nos moviéramos. O tal vez fue él. No quiero inventarte los detalles.
 
-Ernesto buscó la fotografía del cartón con el sello parcial.
+Ernesto buscó en su teléfono la fotografía del cartón con el sello parcial.
 
 —¿En qué calle estaba?
 
@@ -523,7 +557,33 @@ Ernesto llevó la mano al teléfono.
 
 —Sí. Pero no necesitamos darle al desconocido ningún dato más.
 
-Él asintió.
+Ernesto se inclinó para tomar el teléfono de Mara. Ella lo apartó con suavidad.
+
+—Yo recibí la llamada. Déjame contarla a mí.
+
+Sacó el cuaderno. Escribió la hora que aparecía en el historial y los términos de la pregunta tal como los recordaba. No conservaba una grabación y dejó indicado que aquellas palabras no eran una transcripción exacta. Después redactó un mensaje corto para Lidia, ofreciéndole su relato y preguntándole cómo incorporarlo a lo que llevaban registrado.
+
+Ernesto vio que había dejado al final un espacio de dos líneas.
+
+—¿Para qué es eso?
+
+—Por si me acuerdo de algo más.
+
+Él quiso decirle que no era necesario dejar espacio en una hoja nueva. Pensó en los formularios vacíos que a él le había tocado completar y se guardó la observación.
+
+—Esta mañana tuve ganas de corregirlo todo —dijo al cabo de un rato—. Que mi nombre dejara de aparecer ahí, que el tuyo volviera a estar donde debía. Como cuando alguien se equivoca en una fecha.
+
+Mara cerró el cuaderno.
+
+—Mi nombre está conmigo. Lo que no sabemos es de quién más estamos hablando.
+
+—Pero si el registro es un error...
+
+—Entonces lo aclararemos. No quiero que lo den por resuelto antes de saber a quién tenemos que escuchar.
+
+Ernesto miró el expediente imaginario que había ido componiendo a lo largo de aquellos dos días. En él figuraban su mujer, su firma y una persona que había cometido una equivocación. Había dejado fuera a casi todos los demás.
+
+—De acuerdo —dijo.
 
 Mara tomó el bolso y recuperó el cuaderno. Retiró la fotografía. Después fue al dormitorio y regresó con la caja de zapatos. Sacó el sobre amarillo, lo depositó sobre la mesa y cerró la caja.
 
@@ -547,12 +607,16 @@ Mara lo observó durante un instante.
 
 Ernesto contempló el dibujo.
 
-El teléfono de Mara permanecía sobre la mesa, en silencio.
+El teléfono de Mara permanecía sobre la mesa, en silencio. Ella puso el cuaderno junto al dibujo, sin tapar ninguna de las puertas, y anotó algo en una página nueva.
 
-Por primera vez, ninguno de los dos intentó interpretar aquel silencio por su cuenta.
+Ernesto se inclinó para leerlo.
+
+*¿Quién estaba esperando?*
+
+Durante dos días habían intentado averiguar quién había recibido el sobre. Ninguno había preguntado qué pasó con la persona que se quedó esperándolo.
 
 ***
 
-**Fin del capítulo III — versión 0.1, borrador de trabajo.**
+**Fin del capítulo III — versión 0.2, borrador de trabajo.**
 
-**Nota editorial (no forma parte de la novela):** la declaración de Inés aporta contexto espacial, no confirma identidades ni procedencia documental. La interpretación de «la otra» como posible referencia a una entrada es hipótesis, no respuesta definitiva. La llamada no acredita identidad oficial. Revisar cronología, continuidad de los objetos y plausibilidad institucional antes de aprobación.
+**Nota editorial (no forma parte de la novela):** la declaración de Inés aporta contexto espacial, no confirma identidades ni procedencia documental. La interpretación de «la otra» como posible referencia a una entrada es hipótesis, no respuesta definitiva. La llamada no acredita identidad oficial. La fotografía de la fachada es contemporánea y no prueba cómo eran los espacios hace veintisiete años. El recuerdo incidental de Inés no identifica a ningún interesado del paquete. La nota de Mara sobre la llamada es un relato personal, no una transcripción ni una prueba de identidad. Revisar cronología, continuidad de los objetos y plausibilidad institucional antes de aprobación.
