@@ -22,7 +22,7 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 4. Filosofía: ¿qué determina la existencia de una persona ante los demás?
 
 ## Principios editoriales
-- **Primero literatura; después ilustraciones interiores.** La portada vectorial conceptual fue autorizada expresamente como excepción. Las ilustraciones de capítulos siguen pendientes.
+- **Primero literatura; arte final después.** Se permiten prompts y pruebas gráficas de capítulos en borrador; la selección y maquetación definitiva dependen del texto revisado.
 - Una ilustración excepcional al comienzo de **cada capítulo** en la futura edición ilustrada.
 - Ilustraciones intermedias aproximadamente cada **10–15 páginas**, ajustadas al ritmo dramático y la maquetación definitiva, sin imponer escenas superfluas.
 - Cada imagen futura tendrá una función estética, narrativa y —cuando corresponda— una pista reinterpretada en la relectura.
@@ -41,6 +41,8 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 - La paginación final depende de tamaño, tipografía, ilustraciones y composición.
 
 ## Elementos editoriales disponibles
+- [Prompts originales del capítulo I](editorial/ilustraciones/CAPITULO_01_PROMPTS.md): personaje, firma, archivo y ambiente portuario.
+- [Control de fases](editorial/CONTROL_FASES.md): seguimiento editable de entregables.
 - [Identidad de Editorial BlackMamba](editorial/SELLO_EDITORIAL.md): denominación, dirección editorial y criterios de producción.
 - [Portada conceptual SVG](editorial/portada-conceptual.svg): primer diseño de trabajo, no edición definitiva de imprenta.
 - [Portada interior](preliminares/portada-interior.md).
@@ -52,7 +54,7 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 - [Plan de distribución comercial](editorial/PLAN_DISTRIBUCION.md): publicación independiente en aplicaciones de lectura.
 - [ROADMAP.md](ROADMAP.md): fases y criterios de aprobación.
 - [editorial/BIBLIA_NARRATIVA.md](editorial/BIBLIA_NARRATIVA.md): personajes, dilemas, cronología y pistas.
-- [editorial/REGLAS_DE_ILUSTRACION.md](editorial/REGLAS_DE_ILUSTRACION.md): lineamientos para la **fase posterior**, sin ilustraciones generadas.
+- [editorial/REGLAS_DE_ILUSTRACION.md](editorial/REGLAS_DE_ILUSTRACION.md): lineamientos de arte original y producción por etapas.
 - [manuscrito/acto-01/01-fe-de-erratas.md](manuscrito/acto-01/01-fe-de-erratas.md): apertura inicial en `main`; borrador extendido disponible en la rama `borrador/capitulo-01`.
 
 ## Identidad editorial
