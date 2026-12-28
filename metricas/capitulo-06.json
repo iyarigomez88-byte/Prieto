@@ -1,0 +1,17 @@
+{
+  "project": "El Índice de las Sombras",
+  "repository": "iyarigomez88-byte/Prieto",
+  "chapter": "06 — Las constancias ausentes",
+  "version": "0.1",
+  "status": "borrador",
+  "counting_rule": "Desde el primer párrafo narrativo hasta la última frase narrativa, sin cabeceras ni notas editoriales; unidades alfanuméricas Unicode con apóstrofes y guiones internos.",
+  "words": 4795,
+  "characters_with_spaces": 28879,
+  "characters_without_whitespace": 23749,
+  "paragraph_blocks": 323,
+  "dialogue_paragraph_blocks": 125,
+  "pages": "Pendiente de maquetación definitiva",
+  "illustrations": "Prompts candidatos pendientes de aprobación",
+  "last_verified_date": "2026-12-28",
+  "estimated_reading_minutes_at_230_wpm": 21
+}
