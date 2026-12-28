@@ -14,6 +14,7 @@ El autor autorizó trabajar en propuestas gráficas del capítulo I antes de fin
 
 ## Inventario
 - [Capítulo I — prompts originales y escenas](ilustraciones/CAPITULO_01_PROMPTS.md).
+- [Capítulo II — prompts originales y escenas](ilustraciones/CAPITULO_02_PROMPTS.md).
 - [Control de fases](CONTROL_FASES.md).
 
-Estado: prompts del primer capítulo preparados; no se declara ninguna ilustración interior final incorporada.
+Estado: prompts de los capítulos I y II preparados; no se declara ninguna ilustración interior final incorporada.
