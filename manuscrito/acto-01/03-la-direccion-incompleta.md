@@ -509,7 +509,7 @@ Mara lo miró.
 
 —Dijo que lo importante era una entrega.
 
-Ernesto pensó en las tres palabras que habían encontrado en el catálogo. En la segunda, tachada, y en la última, subrayada.
+Ernesto pensó en las tres palabras que habían encontrado en la relación de objetos. En la segunda, tachada, y en la última, subrayada.
 
 —¿Qué más?
 
