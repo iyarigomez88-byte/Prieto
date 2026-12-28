@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2400" viewBox="0 0 1600 2400" role="img" aria-labelledby="title desc">
+<title id="title">La anatomía del error — cubierta conceptual</title>
+<desc id="desc">Cubierta oscura con siete perforaciones, trazos rojos semejantes a un expediente alterado, una ciudad portuaria y un sello de registro cancelado.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171b1c"/><stop offset=".55" stop-color="#090d10"/><stop offset="1" stop-color="#1a1113"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#8b2931" stop-opacity=".22"/><stop offset=".7" stop-color="#582028" stop-opacity=".07"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  <pattern id="paper" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M0 71.5H72M71.5 0V72" fill="none" stroke="#c8b8a0" stroke-opacity=".055" stroke-width="1"/></pattern>
+  <filter id="grain"><feTurbulence baseFrequency=".53" numOctaves="3" seed="11" stitchTiles="stitch" type="fractalNoise"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".11"/></feComponentTransfer></filter>
+  <filter id="shadow"><feGaussianBlur stdDeviation="25"/></filter>
+</defs>
+<rect width="1600" height="2400" fill="url(#bg)"/>
+<rect width="1600" height="2400" fill="url(#paper)"/>
+<rect width="1600" height="2400" filter="url(#grain)" opacity=".28"/>
+<ellipse cx="800" cy="1160" rx="730" ry="850" fill="url(#glow)"/>
+<path d="M154 167 H1446 M154 2193 H1446" stroke="#a58e79" stroke-width="2" stroke-opacity=".65"/>
+<path d="M172 190 V2170 M1428 190 V2170" stroke="#a58e79" stroke-width="1" stroke-opacity=".23"/>
+<text x="800" y="283" font-size="44" text-anchor="middle" font-family="Georgia,serif" letter-spacing="13" fill="#c5b9a3">IYARI CANCINO GÓMEZ</text>
+<text x="800" y="615" font-family="Georgia,serif" font-size="73" font-weight="normal" text-anchor="middle" letter-spacing="14" fill="#e4dac5">LA ANATOMÍA</text>
+<text x="800" y="733" font-family="Georgia,serif" font-size="118" font-weight="normal" text-anchor="middle" letter-spacing="12" fill="#efe5d2">DEL ERROR</text>
+<line x1="390" x2="1210" y1="795" y2="795" stroke="#af3e43" stroke-width="2" opacity=".78"/>
+<g transform="translate(0 75)">
+<rect x="360" y="935" width="880" height="930" rx="2" fill="#d7c5a5" opacity=".04" stroke="#dbc9ae" stroke-opacity=".45" stroke-width="2" transform="rotate(-5 800 1400)"/>
+<path d="M465 1110 L1138 1051 M473 1170 L1147 1111 M481 1230 L1155 1171 M489 1290 L1163 1231 M497 1350 L1171 1291 M505 1410 L1179 1351 M513 1470 L1187 1411" stroke="#dccbb5" opacity=".15" stroke-width="2"/>
+<circle cx="768" cy="1343" r="335" fill="none" stroke="#a23d42" stroke-opacity=".24" stroke-width="4" stroke-dasharray="15 22"/>
+<circle cx="768" cy="1343" r="248" fill="none" stroke="#f2dfc1" stroke-opacity=".11" stroke-width="2"/>
+<path d="M543 1705 C330 1460 510 1112 797 1219 C1044 1311 1109 1481 966 1573 C839 1654 666 1519 746 1409 C818 1313 946 1374 934 1465 C922 1556 841 1563 802 1503 C771 1455 796 1418 829 1398" fill="none" stroke="#a63138" stroke-opacity=".3" stroke-width="30" filter="url(#shadow)"/>
+<path d="M543 1705 C330 1460 510 1112 797 1219 C1044 1311 1109 1481 966 1573 C839 1654 666 1519 746 1409 C818 1313 946 1374 934 1465 C922 1556 841 1563 802 1503 C771 1455 796 1418 829 1398" fill="none" stroke="#a7353e" stroke-width="8" stroke-linecap="round"/>
+<path d="M818 1399 l18 -31 l-6 38 l21 12" fill="none" stroke="#a7353e" stroke-width="5" stroke-linecap="round"/>
+<g fill="#0b0e10" stroke="#d3c0a0" stroke-width="3">
+<circle cx="463" cy="1091" r="14"/><circle cx="463" cy="1163" r="14"/><circle cx="463" cy="1235" r="14"/><circle cx="463" cy="1307" r="14"/><circle cx="463" cy="1379" r="14"/><circle cx="463" cy="1451" r="14"/><circle cx="463" cy="1523" r="14"/>
+</g>
+<text transform="rotate(-5 800 1400)" x="795" y="1771" fill="#c6ad93" fill-opacity=".45" font-size="39" font-family="Georgia,serif" text-anchor="middle" letter-spacing="9">REGISTRO INEXISTENTE</text>
+</g>
+<path d="M0 2034 L185 2034 L185 2015 L248 2015 L248 1988 L275 1988 L275 2034 L412 2034 L412 2017 L444 2017 L444 1991 L467 1991 L467 2034 L652 2034 L652 1973 L678 1973 L678 2034 L721 2034 L721 1981 L740 1981 L740 1950 L756 1950 L756 2034 L891 2034 L891 1995 L916 1995 L916 2034 L1000 2034 L1000 2015 L1029 2015 L1029 2034 L1177 2034 L1177 2000 L1202 2000 L1202 2034 L1430 2034 L1430 2011 L1600 2011" fill="none" stroke="#b4a188" stroke-opacity=".28" stroke-width="3"/>
+<path d="M0 2050 Q400 2035 800 2049 T1600 2044" fill="none" stroke="#b4a188" stroke-opacity=".15" stroke-width="3"/>
+<text x="800" y="2133" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="34" fill="#bcb09e">Todos recordaban lo sucedido.</text>
+<text x="800" y="2178" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="34" fill="#bcb09e">Ninguno recordaba lo mismo.</text>
+<text x="800" y="2290" text-anchor="middle" font-family="Georgia,serif" font-size="25" letter-spacing="9" fill="#b59d7c">EDICIÓN DE TRABAJO · 2026</text>
+</svg>
