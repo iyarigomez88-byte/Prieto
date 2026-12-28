@@ -4,7 +4,7 @@
 
 > Todos recordaban lo sucedido. Ninguno recordaba lo mismo.
 
-**Estado:** Desarrollo editorial · Portada conceptual y borrador del capítulo I (0.2)  
+**Estado:** Desarrollo editorial · Portada conceptual y borradores de capítulos I (0.2) y II (0.1)  
 **Género:** novela negra literaria, thriller psicológico, ficción filosófica.  
 **Autor:** Iyari Cancino Gómez  
 **Sello editorial:** [Editorial BlackMamba](editorial/SELLO_EDITORIAL.md) · En desarrollo  
@@ -47,6 +47,9 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 - [Portada conceptual SVG](editorial/portada-conceptual.svg): primer diseño de trabajo, no edición definitiva de imprenta.
 - [Portada interior](preliminares/portada-interior.md).
 - [Dedicatoria](preliminares/dedicatoria.md): texto completo dedicado a Caridad, Adrián, Ruth, la abuela y la madre del autor.
+- [Borrador del capítulo II — La caja sin inventario](../../blob/borrador/capitulo-02/manuscrito/acto-01/02-la-caja-sin-inventario.md): versión 0.1, 3467 palabras, título provisional.
+- [Métricas del capítulo II](../../blob/borrador/capitulo-02/metricas/capitulo-02.json).
+- [Prompts originales del capítulo II](editorial/ilustraciones/CAPITULO_02_PROMPTS.md): tres escenas candidatas.
 - [Borrador completo del capítulo I (rama de trabajo)](../../tree/borrador/capitulo-01/manuscrito/acto-01): versión 0.2, en evaluación.
 - [Métricas del capítulo I](../../blob/borrador/capitulo-01/metricas/capitulo-01.json): conteo automatizado en la rama de trabajo.
 
@@ -61,6 +64,6 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 Editorial BlackMamba es el sello propio acordado para PRIETO. El título definitivo es *El Índice de las Sombras*. PRIETO se conserva como nombre interno del repositorio. La cubierta gráfica final deberá validarse antes de la publicación. La identidad editorial no supone que se haya registrado una marca o asignado un ISBN.
 
 ## Protección del manuscrito
-**Atención:** el repositorio se creó como **público**, por lo que el contenido aquí publicado es visible para otros usuarios. **Las ramas también son públicas**. El borrador completo 0.2 del capítulo I se encuentra publicado en la rama de trabajo por solicitud de continuar la novela. No depositar futuros secretos ni material que deba permanecer confidencial hasta convertir el repositorio en privado en GitHub → Settings → General → Danger Zone → Change repository visibility. Esta advertencia no modifica la visibilidad automáticamente.
+**Atención:** el repositorio se creó como **público**, por lo que el contenido aquí publicado es visible para otros usuarios. **Las ramas también son públicas**. Los borradores de los capítulos I y II se encuentran publicados en sus ramas de trabajo por solicitud del autor. No depositar futuros secretos ni material que deba permanecer confidencial hasta convertir el repositorio en privado en GitHub → Settings → General → Danger Zone → Change repository visibility. Esta advertencia no modifica la visibilidad automáticamente.
 
 © 2026 Iyari Cancino Gómez. Todos los derechos reservados. La presencia en GitHub no otorga licencia de reutilización de la obra.
