@@ -20,9 +20,9 @@ Editorial BlackMamba es la identidad editorial acordada para el proyecto PRIETO.
 ## Aplicación al proyecto
 
 - Nombre del proyecto: PRIETO.
-- Título registrado actualmente en el README: *La anatomía del error*.
-- Variante de título desarrollada en las pruebas de cubierta: *El Índice de las Sombras*.
-- Pendiente: confirmar cuál será el título definitivo antes de unificar todos los materiales.
+- Título definitivo aprobado: *El Índice de las Sombras*.
+- Título de trabajo anterior: *La anatomía del error* (referencia histórica, no título de publicación).
+- Pendiente: validar la cubierta gráfica definitiva.
 - Sello: **Editorial BlackMamba**.
 - Autor: **Iyari Cancino Gómez**.
 - Estado: edición de trabajo, sin ISBN asignado en este repositorio.
@@ -30,11 +30,12 @@ Editorial BlackMamba es la identidad editorial acordada para el proyecto PRIETO.
 ## Producción y publicación
 
 1. Consolidar manuscrito y revisión editorial.
-2. Confirmar título, subtítulo y colección (si corresponde).
+2. Aplicar el título definitivo; confirmar subtítulo y colección sólo si corresponde.
 3. Revisar créditos, derechos y disponibilidad de los elementos gráficos.
 4. Preparar portada, página legal y metadatos coherentes.
 5. Confirmar registro de marca, requisitos de publicación e ISBN cuando corresponda; documentarlos antes de anunciar cualquier registro como obtenido.
 6. Validar pruebas de impresión y exportaciones finales.
 7. Registrar la edición aprobada en el catálogo editorial.
+8. Ejecutar el [plan de distribución comercial](PLAN_DISTRIBUCION.md), sujeto a cumplimiento de los requisitos de cada tienda.
 
 Las colecciones Obsidiana, Atenea y Alquimia son posibles líneas de catálogo, sujetas a aprobación. No se presentan como colecciones ya publicadas.
