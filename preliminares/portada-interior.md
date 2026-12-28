@@ -4,6 +4,8 @@
 
 **Iyari Cancino Gómez**
 
+**Editorial BlackMamba**
+
 ---
 
 Todos recordaban lo sucedido. Ninguno recordaba lo mismo.
