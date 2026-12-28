@@ -1,5 +1,5 @@
 # PRIETO
-## La anatomía del error
+## El Índice de las Sombras
 ### Una novela de Iyari Cancino Gómez
 
 > Todos recordaban lo sucedido. Ninguno recordaba lo mismo.
@@ -7,6 +7,7 @@
 **Estado:** Desarrollo editorial · Edición de trabajo 0.1  
 **Género:** novela negra literaria, thriller psicológico, ficción filosófica.  
 **Autor:** Iyari Cancino Gómez  
+**Sello editorial:** [Editorial BlackMamba](editorial/SELLO_EDITORIAL.md)  
 **Propósito:** construir una novela original, literariamente exigente, con profundidad psicológica, arquitectura causal verificable y un universo visual que se producirá **después** de consolidar el manuscrito.
 
 ## Premisa de trabajo
@@ -40,6 +41,8 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 - La paginación final depende de tamaño, tipografía, ilustraciones y composición.
 
 ## Estructura
+- [Identidad editorial](editorial/SELLO_EDITORIAL.md).
+- [Plan de distribución comercial](editorial/PLAN_DISTRIBUCION.md).
 - [ROADMAP.md](ROADMAP.md): fases y criterios de aprobación.
 - [editorial/BIBLIA_NARRATIVA.md](editorial/BIBLIA_NARRATIVA.md): personajes, dilemas, cronología y pistas.
 - [editorial/REGLAS_DE_ILUSTRACION.md](editorial/REGLAS_DE_ILUSTRACION.md): lineamientos para la **fase posterior**, sin ilustraciones generadas.
