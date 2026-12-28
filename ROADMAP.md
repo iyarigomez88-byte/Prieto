@@ -18,7 +18,8 @@
 - [x] Escribir borrador 0.2 del capítulo I, «Fe de erratas» (4 608 palabras según métrica registrada en rama de trabajo).
 - [x] Desarrollar borrador 0.1 de capítulo II, «La caja sin inventario» (título provisional; 3467 palabras).
 - [x] Desarrollar borrador 0.1 del capítulo III, «La dirección incompleta» (título provisional; 3475 palabras).
-- [ ] Revisar extensión, tensión narrativa y continuidad de capítulos I–III.
+- [x] Desarrollar borrador 0.1 del capítulo IV, «El reverso de la copia» (título provisional; 4996 palabras, extensión ampliada a petición del autor).
+- [ ] Revisar extensión, tensión narrativa y continuidad de capítulos I–IV.
 - [ ] Revisión estructural; después revisión frase a frase.
 - [ ] Desarrollar cuatro actos y 24 capítulos (estructura sujeta a la historia).
 - [ ] Mantener el manuscrito completo inédito fuera de un repositorio público.
@@ -33,7 +34,8 @@
 - [x] Documentar cuatro composiciones candidatas y prompts originales del capítulo I.
 - [x] Documentar tres composiciones candidatas y prompts originales del capítulo II.
 - [x] Documentar tres composiciones candidatas y prompts originales del capítulo III.
-- [ ] Generar y aprobar pruebas gráficas originales de los tres capítulos.
+- [x] Documentar cuatro composiciones candidatas y prompts originales del capítulo IV.
+- [ ] Generar y aprobar pruebas gráficas originales de los cuatro capítulos.
 - [ ] Definir biblia visual al tener escenas y símbolos estabilizados.
 - [ ] Diseñar una ilustración al comienzo de cada capítulo.
 - [ ] Seleccionar interludios ilustrados cada 10–15 páginas, ajustables según maquetación.
