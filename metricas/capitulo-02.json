@@ -1,0 +1,17 @@
+{
+  "project": "El Índice de las Sombras",
+  "repository": "iyarigomez88-byte/Prieto",
+  "chapter": "02 — La caja sin inventario",
+  "version": "0.1",
+  "status": "borrador",
+  "counting_rule": "Desde el primer párrafo narrativo hasta la última frase narrativa, sin cabeceras ni notas editoriales; unidades alfanuméricas Unicode con apóstrofes y guiones internos.",
+  "words": 3467,
+  "characters_with_spaces": 21233,
+  "characters_without_whitespace": 17516,
+  "paragraph_blocks": 248,
+  "dialogue_paragraph_blocks": 126,
+  "estimated_reading_minutes_at_230_wpm": 15,
+  "pages": "Pendiente de maquetación definitiva",
+  "illustrations": "Prompts candidatos pendientes de aprobación",
+  "last_verified_date": "2026-12-28"
+}
