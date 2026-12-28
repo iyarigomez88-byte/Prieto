@@ -4,7 +4,7 @@
 
 > Todos recordaban lo sucedido. Ninguno recordaba lo mismo.
 
-**Estado:** Desarrollo editorial · Portada conceptual y borradores de capítulos I (0.2), II (0.1), III (0.2), IV (0.1) y V (0.1)  
+**Estado:** Desarrollo editorial · Portada conceptual y borradores de capítulos I (0.2), II (0.1), III (0.2), IV (0.1), V (0.1) y VI (0.1)  
 **Género:** novela negra literaria, thriller psicológico, ficción filosófica.  
 **Autor:** Iyari Cancino Gómez  
 **Sello editorial:** [Editorial BlackMamba](editorial/SELLO_EDITORIAL.md) · En desarrollo  
@@ -41,6 +41,9 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 - La paginación final depende de tamaño, tipografía, ilustraciones y composición.
 
 ## Elementos editoriales disponibles
+- [Borrador del capítulo VI — Las constancias ausentes](../../blob/borrador/capitulo-06/manuscrito/acto-01/06-las-constancias-ausentes.md): versión 0.1, 4795 palabras, título provisional; cierre propuesto del acto I.
+- [Métricas del capítulo VI](../../blob/borrador/capitulo-06/metricas/capitulo-06.json).
+- [Prompts originales del capítulo VI](editorial/ilustraciones/CAPITULO_06_PROMPTS.md): cuatro escenas candidatas.
 - [Borrador del capítulo V — La persona que esperaba](../../blob/borrador/capitulo-05/manuscrito/acto-01/05-la-persona-que-esperaba.md): versión 0.1, 5045 palabras, título provisional.
 - [Métricas del capítulo V](../../blob/borrador/capitulo-05/metricas/capitulo-05.json).
 - [Prompts originales del capítulo V](editorial/ilustraciones/CAPITULO_05_PROMPTS.md): cuatro escenas candidatas.
@@ -63,6 +66,7 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 - [Métricas del capítulo I](../../blob/borrador/capitulo-01/metricas/capitulo-01.json): conteo automatizado en la rama de trabajo.
 
 ## Estructura
+- [Continuidad I–VI](editorial/CONTINUIDAD_I_VI.md): registro al cierre propuesto del acto I, con hechos narrados, testimonios e hipótesis abiertas.
 - [Continuidad I–V](editorial/CONTINUIDAD_I_V.md): registro actualizado de hechos narrados, testimonios e hipótesis abiertas.
 - [Continuidad I–IV](editorial/CONTINUIDAD_I_IV.md): hechos narrados e hipótesis abiertas, sin revelar el desenlace.
 - [Continuidad I–III](editorial/CONTINUIDAD_I_III.md): versión anterior del registro.
@@ -76,6 +80,6 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 Editorial BlackMamba es el sello propio acordado para PRIETO. El título definitivo es *El Índice de las Sombras*. PRIETO se conserva como nombre interno del repositorio. La cubierta gráfica final deberá validarse antes de la publicación. La identidad editorial no supone que se haya registrado una marca o asignado un ISBN.
 
 ## Protección del manuscrito
-**Atención:** el repositorio se creó como **público**, por lo que el contenido aquí publicado es visible para otros usuarios. **Las ramas también son públicas**. Los borradores de los capítulos I, II, III, IV y V se encuentran publicados en sus ramas de trabajo por solicitud del autor. No depositar futuros secretos ni material que deba permanecer confidencial hasta convertir el repositorio en privado en GitHub → Settings → General → Danger Zone → Change repository visibility. Esta advertencia no modifica la visibilidad automáticamente.
+**Atención:** el repositorio se creó como **público**, por lo que el contenido aquí publicado es visible para otros usuarios. **Las ramas también son públicas**. Los borradores de los capítulos I, II, III, IV, V y VI se encuentran publicados en sus ramas de trabajo por solicitud del autor. No depositar futuros secretos ni material que deba permanecer confidencial hasta convertir el repositorio en privado en GitHub → Settings → General → Danger Zone → Change repository visibility. Esta advertencia no modifica la visibilidad automáticamente.
 
 © 2026 Iyari Cancino Gómez. Todos los derechos reservados. La presencia en GitHub no otorga licencia de reutilización de la obra.
