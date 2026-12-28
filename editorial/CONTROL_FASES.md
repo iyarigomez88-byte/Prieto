@@ -60,4 +60,16 @@
 
 [Prompts del capítulo IV](ilustraciones/CAPITULO_04_PROMPTS.md).
 
+## Capítulo V — La persona que esperaba (título provisional)
+
+- [x] Continuar desde la nota marginal del IV y ampliar el conflicto a una interesada independiente.
+- [x] Completar borrador 0.1 en `borrador/capitulo-05`.
+- [x] Calcular métricas narrativas: 5045 palabras; aproximadamente 22 minutos a 230 palabras/minuto.
+- [x] Registrar nuevas pistas y sus límites en [Continuidad I–V](CONTINUIDAD_I_V.md).
+- [x] Documentar cuatro escenas candidatas para ilustraciones originales.
+- [ ] Auditar causalidad, cronología, ritmo, actuaciones de archivo y continuidad I–V.
+- [ ] Generar pruebas gráficas, aprobar selección y maquetación.
+
+[Prompts del capítulo V](ilustraciones/CAPITULO_05_PROMPTS.md).
+
 Los checklists específicos se actualizan con evidencia real; no se anticipan cierres de fase.
