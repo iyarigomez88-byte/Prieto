@@ -1,8 +1,10 @@
-# LA ANATOMÍA DEL ERROR
+# EL ÍNDICE DE LAS SOMBRAS
 
 *Novela*
 
 **Iyari Cancino Gómez**
+
+**Editorial BlackMamba**
 
 ---
 
