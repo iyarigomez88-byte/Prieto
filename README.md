@@ -7,6 +7,7 @@
 **Estado:** Desarrollo editorial · Portada conceptual y borrador del capítulo I (0.2)  
 **Género:** novela negra literaria, thriller psicológico, ficción filosófica.  
 **Autor:** Iyari Cancino Gómez  
+**Sello editorial:** [Editorial BlackMamba](editorial/SELLO_EDITORIAL.md) · En desarrollo  
 **Propósito:** construir una novela original, literariamente exigente, con profundidad psicológica, arquitectura causal verificable y un universo visual que se desarrollará integralmente **después** de consolidar el manuscrito; la portada conceptual inicial fue autorizada como excepción.
 
 ## Premisa de trabajo
@@ -40,6 +41,7 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 - La paginación final depende de tamaño, tipografía, ilustraciones y composición.
 
 ## Elementos editoriales disponibles
+- [Identidad de Editorial BlackMamba](editorial/SELLO_EDITORIAL.md): denominación, dirección editorial y criterios de producción.
 - [Portada conceptual SVG](editorial/portada-conceptual.svg): primer diseño de trabajo, no edición definitiva de imprenta.
 - [Portada interior](preliminares/portada-interior.md).
 - [Dedicatoria](preliminares/dedicatoria.md): texto completo dedicado a Caridad, Adrián, Ruth, la abuela y la madre del autor.
@@ -51,6 +53,9 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 - [editorial/BIBLIA_NARRATIVA.md](editorial/BIBLIA_NARRATIVA.md): personajes, dilemas, cronología y pistas.
 - [editorial/REGLAS_DE_ILUSTRACION.md](editorial/REGLAS_DE_ILUSTRACION.md): lineamientos para la **fase posterior**, sin ilustraciones generadas.
 - [manuscrito/acto-01/01-fe-de-erratas.md](manuscrito/acto-01/01-fe-de-erratas.md): apertura inicial en `main`; borrador extendido disponible en la rama `borrador/capitulo-01`.
+
+## Identidad editorial
+Editorial BlackMamba es el sello propio acordado para PRIETO. El título definitivo y la unificación de las cubiertas se resolverán antes de la producción final. La identidad editorial no supone que se haya registrado una marca o asignado un ISBN.
 
 ## Protección del manuscrito
 **Atención:** el repositorio se creó como **público**, por lo que el contenido aquí publicado es visible para otros usuarios. **Las ramas también son públicas**. El borrador completo 0.2 del capítulo I se encuentra publicado en la rama de trabajo por solicitud de continuar la novela. No depositar futuros secretos ni material que deba permanecer confidencial hasta convertir el repositorio en privado en GitHub → Settings → General → Danger Zone → Change repository visibility. Esta advertencia no modifica la visibilidad automáticamente.
