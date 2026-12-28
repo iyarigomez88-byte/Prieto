@@ -1,6 +1,7 @@
 # Roadmap editorial — PRIETO / La anatomía del error
 
 **Autor:** Iyari Cancino Gómez  
+**Sello:** Editorial BlackMamba  
 **Estado:** 0.1 / planteamiento. Todos los objetivos son provisionales.
 
 ## Fase 1. Arquitectura narrativa
@@ -30,6 +31,10 @@
 - [ ] Auditar posibles spoilers visuales y pistas intencionales.
 
 ## Fase 5. Producción editorial
+- [x] Definir la denominación Editorial BlackMamba como sello propio del proyecto.
+- [ ] Confirmar el título definitivo y unificar cubierta, portada interior y metadatos.
+- [ ] Preparar ficha editorial, página legal y créditos definitivos; verificar registros e ISBN cuando corresponda.
+- [ ] Validar variante de cubierta para impresión económica en papel blanco.
 - [ ] Corrección de estilo y pruebas.
 - [ ] Ediciones de lectura en DOCX y PDF.
 - [ ] Maquetación de la edición ilustrada.
