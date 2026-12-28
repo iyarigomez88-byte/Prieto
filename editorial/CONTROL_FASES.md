@@ -40,12 +40,24 @@
 ## Capítulo III — La dirección incompleta (título provisional)
 
 - [x] Continuar desde el hallazgo del capítulo II; desplazar la investigación al espacio urbano y a la memoria de Mara.
-- [x] Completar borrador 0.1 en `borrador/capitulo-03` y revisar a 0.2: tensión, agencia de Mara y cierre.
-- [x] Verificar métricas narrativas: 4075 palabras; aproximadamente 18 minutos a 230 palabras/minuto.
+- [x] Completar borrador 0.1 en `borrador/capitulo-03`.
+- [x] Verificar métricas narrativas: 3475 palabras; aproximadamente 15 minutos a 230 palabras/minuto.
 - [x] Documentar tres escenas candidatas para ilustraciones originales.
 - [ ] Completar auditoría de cronología, causalidad, ritmo, pistas y plausibilidad.
 - [ ] Generar pruebas, seleccionar arte y aprobar maquetación.
 
 [Prompts del capítulo III](ilustraciones/CAPITULO_03_PROMPTS.md).
+
+## Capítulo IV — El reverso de la copia (título provisional)
+
+- [x] Ampliar extensión narrativa a petición del autor.
+- [x] Completar borrador 0.1 en `borrador/capitulo-04`.
+- [x] Calcular métricas narrativas: 4996 palabras; aproximadamente 22 minutos a 230 palabras/minuto.
+- [x] Registrar avance comprobable de pistas y distinguir hipótesis.
+- [x] Documentar cuatro escenas candidatas para ilustraciones originales.
+- [ ] Auditoría de continuidad, ritmo, cronología y procedimientos ficticios.
+- [ ] Generar, aprobar y maquetar ilustraciones.
+
+[Prompts del capítulo IV](ilustraciones/CAPITULO_04_PROMPTS.md).
 
 Los checklists específicos se actualizan con evidencia real; no se anticipan cierres de fase.
