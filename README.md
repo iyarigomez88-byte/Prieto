@@ -4,7 +4,7 @@
 
 > Todos recordaban lo sucedido. Ninguno recordaba lo mismo.
 
-**Estado:** Desarrollo editorial · Portada conceptual y borradores de capítulos I (0.2), II (0.1) y III (0.2)  
+**Estado:** Desarrollo editorial · Portada conceptual y borradores de capítulos I (0.2), II (0.1), III (0.1) y IV (0.1)  
 **Género:** novela negra literaria, thriller psicológico, ficción filosófica.  
 **Autor:** Iyari Cancino Gómez  
 **Sello editorial:** [Editorial BlackMamba](editorial/SELLO_EDITORIAL.md) · En desarrollo  
@@ -41,7 +41,10 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 - La paginación final depende de tamaño, tipografía, ilustraciones y composición.
 
 ## Elementos editoriales disponibles
-- [Borrador del capítulo III — La dirección incompleta](../../blob/borrador/capitulo-03/manuscrito/acto-01/03-la-direccion-incompleta.md): versión 0.2, 4075 palabras, título provisional.
+- [Borrador del capítulo IV — El reverso de la copia](../../blob/borrador/capitulo-04/manuscrito/acto-01/04-el-reverso-de-la-copia.md): versión 0.1, 4996 palabras, título provisional.
+- [Métricas del capítulo IV](../../blob/borrador/capitulo-04/metricas/capitulo-04.json).
+- [Prompts originales del capítulo IV](editorial/ilustraciones/CAPITULO_04_PROMPTS.md): cuatro escenas candidatas.
+- [Borrador del capítulo III — La dirección incompleta](../../blob/borrador/capitulo-03/manuscrito/acto-01/03-la-direccion-incompleta.md): versión 0.1, 3475 palabras, título provisional.
 - [Métricas del capítulo III](../../blob/borrador/capitulo-03/metricas/capitulo-03.json).
 - [Prompts originales del capítulo III](editorial/ilustraciones/CAPITULO_03_PROMPTS.md): tres escenas candidatas.
 - [Prompts originales del capítulo I](editorial/ilustraciones/CAPITULO_01_PROMPTS.md): personaje, firma, archivo y ambiente portuario.
@@ -57,7 +60,8 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 - [Métricas del capítulo I](../../blob/borrador/capitulo-01/metricas/capitulo-01.json): conteo automatizado en la rama de trabajo.
 
 ## Estructura
-- [Continuidad I–III](editorial/CONTINUIDAD_I_III.md): hechos narrados e hipótesis abiertas, sin revelar el desenlace.
+- [Continuidad I–IV](editorial/CONTINUIDAD_I_IV.md): hechos narrados e hipótesis abiertas, sin revelar el desenlace.
+- [Continuidad I–III](editorial/CONTINUIDAD_I_III.md): versión anterior del registro.
 - [Plan de distribución comercial](editorial/PLAN_DISTRIBUCION.md): publicación independiente en aplicaciones de lectura.
 - [ROADMAP.md](ROADMAP.md): fases y criterios de aprobación.
 - [editorial/BIBLIA_NARRATIVA.md](editorial/BIBLIA_NARRATIVA.md): personajes, dilemas, cronología y pistas.
@@ -68,6 +72,6 @@ En una ciudad portuaria mexicana, Ernesto, un corrector de documentos oficiales,
 Editorial BlackMamba es el sello propio acordado para PRIETO. El título definitivo es *El Índice de las Sombras*. PRIETO se conserva como nombre interno del repositorio. La cubierta gráfica final deberá validarse antes de la publicación. La identidad editorial no supone que se haya registrado una marca o asignado un ISBN.
 
 ## Protección del manuscrito
-**Atención:** el repositorio se creó como **público**, por lo que el contenido aquí publicado es visible para otros usuarios. **Las ramas también son públicas**. Los borradores de los capítulos I, II y III se encuentran publicados en sus ramas de trabajo por solicitud del autor. No depositar futuros secretos ni material que deba permanecer confidencial hasta convertir el repositorio en privado en GitHub → Settings → General → Danger Zone → Change repository visibility. Esta advertencia no modifica la visibilidad automáticamente.
+**Atención:** el repositorio se creó como **público**, por lo que el contenido aquí publicado es visible para otros usuarios. **Las ramas también son públicas**. Los borradores de los capítulos I, II, III y IV se encuentran publicados en sus ramas de trabajo por solicitud del autor. No depositar futuros secretos ni material que deba permanecer confidencial hasta convertir el repositorio en privado en GitHub → Settings → General → Danger Zone → Change repository visibility. Esta advertencia no modifica la visibilidad automáticamente.
 
 © 2026 Iyari Cancino Gómez. Todos los derechos reservados. La presencia en GitHub no otorga licencia de reutilización de la obra.
