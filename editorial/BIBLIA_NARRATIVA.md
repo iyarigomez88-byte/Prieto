@@ -1,6 +1,6 @@
 # Biblia narrativa — versión de exploración
 
-**Obra de trabajo:** La anatomía del error  
+**Obra de trabajo:** El Índice de las Sombras  
 **Repositorio:** Prieto  
 **Autor:** Iyari Cancino Gómez
 
