@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2400" viewBox="0 0 1600 2400" role="img" aria-labelledby="title desc">
-<title id="title">La anatomía del error — cubierta conceptual</title>
+<title id="title">El Índice de las Sombras — cubierta conceptual</title>
 <desc id="desc">Cubierta oscura con siete perforaciones, trazos rojos semejantes a un expediente alterado, una ciudad portuaria y un sello de registro cancelado.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171b1c"/><stop offset=".55" stop-color="#090d10"/><stop offset="1" stop-color="#1a1113"/></linearGradient>
@@ -15,8 +15,8 @@
 <path d="M154 167 H1446 M154 2193 H1446" stroke="#a58e79" stroke-width="2" stroke-opacity=".65"/>
 <path d="M172 190 V2170 M1428 190 V2170" stroke="#a58e79" stroke-width="1" stroke-opacity=".23"/>
 <text x="800" y="283" font-size="44" text-anchor="middle" font-family="Georgia,serif" letter-spacing="13" fill="#c5b9a3">IYARI CANCINO GÓMEZ</text>
-<text x="800" y="615" font-family="Georgia,serif" font-size="73" font-weight="normal" text-anchor="middle" letter-spacing="14" fill="#e4dac5">LA ANATOMÍA</text>
-<text x="800" y="733" font-family="Georgia,serif" font-size="118" font-weight="normal" text-anchor="middle" letter-spacing="12" fill="#efe5d2">DEL ERROR</text>
+<text x="800" y="615" font-family="Georgia,serif" font-size="65" font-weight="normal" text-anchor="middle" letter-spacing="10" fill="#e4dac5">EL ÍNDICE DE LAS</text>
+<text x="800" y="733" font-family="Georgia,serif" font-size="118" font-weight="normal" text-anchor="middle" letter-spacing="12" fill="#efe5d2">SOMBRAS</text>
 <line x1="390" x2="1210" y1="795" y2="795" stroke="#af3e43" stroke-width="2" opacity=".78"/>
 <g transform="translate(0 75)">
 <rect x="360" y="935" width="880" height="930" rx="2" fill="#d7c5a5" opacity=".04" stroke="#dbc9ae" stroke-opacity=".45" stroke-width="2" transform="rotate(-5 800 1400)"/>
@@ -35,5 +35,5 @@
 <path d="M0 2050 Q400 2035 800 2049 T1600 2044" fill="none" stroke="#b4a188" stroke-opacity=".15" stroke-width="3"/>
 <text x="800" y="2133" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="34" fill="#bcb09e">Todos recordaban lo sucedido.</text>
 <text x="800" y="2178" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="34" fill="#bcb09e">Ninguno recordaba lo mismo.</text>
-<text x="800" y="2290" text-anchor="middle" font-family="Georgia,serif" font-size="25" letter-spacing="9" fill="#b59d7c">EDICIÓN DE TRABAJO · 2026</text>
+<text x="800" y="2290" text-anchor="middle" font-family="Georgia,serif" font-size="25" letter-spacing="9" fill="#b59d7c">EDITORIAL BLACKMAMBA · EDICIÓN DE TRABAJO</text>
 </svg>
