@@ -37,4 +37,15 @@
 
 [Prompts del capítulo II](ilustraciones/CAPITULO_02_PROMPTS.md).
 
+## Capítulo III — La dirección incompleta (título provisional)
+
+- [x] Continuar desde el hallazgo del capítulo II; desplazar la investigación al espacio urbano y a la memoria de Mara.
+- [x] Completar borrador 0.1 en `borrador/capitulo-03`.
+- [x] Verificar métricas narrativas: 3475 palabras; aproximadamente 15 minutos a 230 palabras/minuto.
+- [x] Documentar tres escenas candidatas para ilustraciones originales.
+- [ ] Completar auditoría de cronología, causalidad, ritmo, pistas y plausibilidad.
+- [ ] Generar pruebas, seleccionar arte y aprobar maquetación.
+
+[Prompts del capítulo III](ilustraciones/CAPITULO_03_PROMPTS.md).
+
 Los checklists específicos se actualizan con evidencia real; no se anticipan cierres de fase.
