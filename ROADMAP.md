@@ -16,7 +16,8 @@
 
 ## Fase 2. Escritura
 - [x] Escribir borrador 0.2 del capítulo I, «Fe de erratas» (4 608 palabras según métrica registrada en rama de trabajo).
-- [ ] Desarrollar capítulo II, «La caja sin inventario» (título provisional).
+- [x] Desarrollar borrador 0.1 de capítulo II, «La caja sin inventario» (título provisional; 3467 palabras).
+- [ ] Revisar extensión, tensión narrativa y continuidad de capítulos I–II.
 - [ ] Revisión estructural; después revisión frase a frase.
 - [ ] Desarrollar cuatro actos y 24 capítulos (estructura sujeta a la historia).
 - [ ] Mantener el manuscrito completo inédito fuera de un repositorio público.
@@ -29,7 +30,8 @@
 
 ## Fase 4. Ilustración (propuestas por capítulo; arte final posterior)
 - [x] Documentar cuatro composiciones candidatas y prompts originales del capítulo I.
-- [ ] Generar y aprobar pruebas gráficas originales del capítulo I.
+- [x] Documentar tres composiciones candidatas y prompts originales del capítulo II.
+- [ ] Generar y aprobar pruebas gráficas originales de ambos capítulos.
 - [ ] Definir biblia visual al tener escenas y símbolos estabilizados.
 - [ ] Diseñar una ilustración al comienzo de cada capítulo.
 - [ ] Seleccionar interludios ilustrados cada 10–15 páginas, ajustables según maquetación.
