@@ -1,19 +1,20 @@
-# Política visual — PRODUCCIÓN EN ETAPAS
+# Política visual — grabado original y producción por etapas
 
-## Excepción autorizada por el autor
-El 28 de diciembre de 2026 se solicitó expresamente **subir la portada y comenzar el primer capítulo**. Se admite por ello una **portada conceptual vectorial** para el repositorio, anterior a la fase de ilustración integral. No implica que se hayan iniciado las ilustraciones del interior del libro.
+## Decisión editorial
+El autor autorizó trabajar en propuestas gráficas del capítulo I antes de finalizar el manuscrito. Se conserva la regla de que las ilustraciones definitivas dependen del texto revisado y su paginación. No se reutilizarán imágenes ajenas simplemente porque sean bellas o se parezcan al estilo deseado.
 
-## Edición ilustrada futura
-1. Una ilustración ambiciosa y original al inicio de cada capítulo.
-2. Otra ilustración aproximadamente cada 10–15 páginas, según ritmo y paginación definitiva.
-3. La imagen enriquecerá el texto, pero no será requisito para comprender la historia.
-4. Conservar un registro de pistas visuales, sin anticipar el desenlace.
-5. Acordar unidad estilística, créditos, formato, resolución y sangrado cuando llegue la fase de producción.
+## Unidad de técnica, diversidad de composición
+- Grabado original de inspiración clásica decimonónica, con referencias históricas a la tradición ilustrada de Don Quijote de la Mancha y Gustave Doré, sin calcar ni reutilizar una obra existente.
+- Blanco y negro, plumilla, tramado cruzado, claroscuro y blancos amplios; línea fina apta para papel blanco. 300 DPI a tamaño final, 600 deseables para dibujo lineal.
+- Cada estampa muestra un momento distinto y relevante: personaje, paisaje, arquitectura, objeto o ambiente social; evitar repetir encuadres, poses y fondos.
+- Pistas visuales ancladas en el texto, sin resolver el misterio ni añadir hechos. La lectura debe funcionar sin las imágenes.
+- Apertura por capítulo y posible intermedia aproximadamente cada 10–15 páginas, ajustadas por ritmo y maquetación. Se generan candidatos y se seleccionan, no se obliga a insertar todos.
+- Inventario identificable, título, ancla narrativa, prompt, registro de procedencia, crédito y texto alternativo. Auditar spoilers, coherencia física, contraste y legibilidad antes de aprobar.
+- La portada conceptual SVG está publicada; portada final y arte interior todavía requieren validación.
 
-## Estado actual
-- Portada conceptual: **permitida y publicada como archivo SVG de trabajo**.
-- Ilustraciones de aperturas y escenas: **diferidas** hasta fase gráfica editorial.
-- Portada definitiva de imprenta: **pendiente** de revisión artística y técnica.
+## Inventario
+- [Capítulo I — prompts originales y escenas](ilustraciones/CAPITULO_01_PROMPTS.md).
+- [Capítulo II — prompts originales y escenas](ilustraciones/CAPITULO_02_PROMPTS.md).
+- [Control de fases](CONTROL_FASES.md).
 
-## Línea visual exploratoria
-Grabado contemporáneo, claroscuro, simbolismo abstracto, ciudad portuaria, tinta negra, marfil y carmesí. Esta paleta es orientativa, no impuesta.
+Estado: prompts de los capítulos I y II preparados; no se declara ninguna ilustración interior final incorporada.
