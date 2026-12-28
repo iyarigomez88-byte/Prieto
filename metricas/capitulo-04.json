@@ -1,0 +1,17 @@
+{
+  "project": "El Índice de las Sombras",
+  "repository": "iyarigomez88-byte/Prieto",
+  "chapter": "04 — El reverso de la copia",
+  "version": "0.1",
+  "status": "borrador",
+  "counting_rule": "Desde el primer párrafo narrativo hasta la última frase narrativa, sin cabeceras ni notas editoriales; unidades alfanuméricas Unicode con apóstrofes y guiones internos.",
+  "words": 4996,
+  "characters_with_spaces": 30236,
+  "characters_without_whitespace": 24866,
+  "paragraph_blocks": 364,
+  "dialogue_paragraph_blocks": 156,
+  "estimated_reading_minutes_at_230_wpm": 22,
+  "pages": "Pendiente de maquetación definitiva",
+  "illustrations": "Prompts candidatos pendientes de aprobación",
+  "last_verified_date": "2026-12-28"
+}
