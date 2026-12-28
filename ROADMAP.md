@@ -20,7 +20,8 @@
 - [x] Desarrollar borrador revisado 0.2 del capítulo III, «La dirección incompleta» (título provisional; 4075 palabras).
 - [x] Desarrollar borrador 0.1 del capítulo IV, «El reverso de la copia» (título provisional; 5095 palabras, extensión ampliada a petición del autor).
 - [x] Desarrollar borrador 0.1 del capítulo V, «La persona que esperaba» (título provisional; 5045 palabras, extensión cercana al IV).
-- [ ] Revisar extensión, tensión narrativa y continuidad de capítulos I–V.
+- [x] Desarrollar borrador 0.1 del capítulo VI, «Las constancias ausentes» (título provisional; 4795 palabras, cierre propuesto del acto I).
+- [ ] Revisar extensión, tensión narrativa y continuidad de capítulos I–VI; evaluar cierre del acto I antes de consolidarlo.
 - [ ] Revisión estructural; después revisión frase a frase.
 - [ ] Desarrollar cuatro actos y 24 capítulos (estructura sujeta a la historia).
 - [ ] Mantener el manuscrito completo inédito fuera de un repositorio público.
@@ -37,7 +38,8 @@
 - [x] Documentar tres composiciones candidatas y prompts originales del capítulo III.
 - [x] Documentar cuatro composiciones candidatas y prompts originales del capítulo IV.
 - [x] Documentar cuatro composiciones candidatas y prompts originales del capítulo V.
-- [ ] Generar y aprobar pruebas gráficas originales de los cinco capítulos.
+- [x] Documentar cuatro composiciones candidatas y prompts originales del capítulo VI.
+- [ ] Generar y aprobar pruebas gráficas originales de los seis capítulos.
 - [ ] Definir biblia visual al tener escenas y símbolos estabilizados.
 - [ ] Diseñar una ilustración al comienzo de cada capítulo.
 - [ ] Seleccionar interludios ilustrados cada 10–15 páginas, ajustables según maquetación.
